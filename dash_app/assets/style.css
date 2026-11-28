@@ -1,5 +1,4 @@
-html {
-    font-family: monospace;
-    max-width: 75%;
-    padding: 0 1.5rem;
+/* App overrides on top of the apelayo.com theme (see THEME_CSS in app.py). */
+:root {
+    --measure: 64rem;
 }
